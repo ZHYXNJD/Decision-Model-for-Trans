@@ -1,0 +1,13 @@
+# Closed-loop SUMO traffic-signal control benchmark.
+# Eclipse SUMO is installed through its Python wheels; the `sumo` package sets
+# SUMO_HOME when imported. Tested with Python 3.14.
+-r requirements.txt
+
+sumo-rl==1.4.5
+eclipse-sumo==1.28.0
+sumo-data==1.28.0
+traci==1.28.0
+sumolib==1.28.0
+pettingzoo==1.24.3
+gymnasium>=1.0
+shapely>=2.0

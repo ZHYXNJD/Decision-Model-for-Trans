@@ -1,0 +1,55 @@
+# ---------------------------------------------------------------------------
+# Secrets and local configuration
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+OpenRouter
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv*/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# Editors / OS
+# ---------------------------------------------------------------------------
+.DS_Store
+.idea/
+.vscode/
+
+# ---------------------------------------------------------------------------
+# Data: public datasets are downloaded by the user, never redistributed here
+# ---------------------------------------------------------------------------
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.dat
+*.zip
+*.tar.gz
+
+# ---------------------------------------------------------------------------
+# Generated artifacts: tasks, API runs, results, figures, trained models
+# ---------------------------------------------------------------------------
+tasks/
+runs/
+results/
+models/
+logs/
+outputs/
+docs/figures/
+*.parquet
+
+# Manuscript and office artifacts
+*.docx
+*.pdf
+*.pptx

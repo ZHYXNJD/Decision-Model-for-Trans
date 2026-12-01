@@ -1,0 +1,5 @@
+# Optional reinforcement-learning baselines (PPO / DQN).
+-r requirements-control.txt
+
+stable-baselines3>=2.3
+torch>=2.0
